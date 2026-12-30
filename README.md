@@ -27,8 +27,8 @@ I work across physics, numerical thinking, visual interface design, and web arch
 <p>
   <a href="https://github.com/chou-chuan-chuan/exoplanet_transit_simulation">
     <picture>
-      <source media="(max-width: 768px)" srcset="assets/projects/exoplanet-mobile-light.svg?v=6">
-      <img alt="Exoplanet Transit Simulator project card" src="assets/projects/exoplanet-light.svg?v=6" width="100%">
+      <source media="(max-width: 768px)" srcset="assets/projects/exoplanet-mobile-light.svg?v=7">
+      <img alt="Exoplanet Transit Simulator project card" src="assets/projects/exoplanet-light.svg?v=7" width="100%">
     </picture>
   </a>
 </p>
